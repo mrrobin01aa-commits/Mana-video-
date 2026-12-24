@@ -1,12 +1,21 @@
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 body{background:#111;color:white;text-align:center;font-family:sans-serif;padding:40px 20px}
 h1{font-size:48px}
 input{width:90%;padding:18px;font-size:18px;border-radius:15px;border:none}
 button{margin-top:20px;padding:18px 40px;font-size:20px;background:#00c853;color:white;border:none;border-radius:15px}
+#msg{font-size:20px;margin-top:30px;color:#00e676}
 </style>
 <h1>🦎 Mana Video</h1>
 <p>Yahan likho, video banao!</p>
-<input placeholder="Barf mein chhipkali...">
+<input id="txt" placeholder="Barf mein chhipkali...">
 <br>
-<button>Video Banao</button>
+<button onclick="banao()">Video Banao</button>
+<p id="msg"></p>
+<script>
+function banao(){
+let t=document.getElementById('txt').value;
+document.getElementById('msg').innerText='🦎 Mana video bana raha hai: '+t;
+}
+</script
